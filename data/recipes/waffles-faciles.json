@@ -1,0 +1,100 @@
+{
+  "id": "waffles-faciles",
+  "title": "Waffles fáciles",
+  "moments": ["Desayunos", "Meriendas"],
+  "servings": {
+    "amount": 1,
+    "label": "waffle"
+  },
+  "ingredients": [
+    {
+      "name": "harina común",
+      "quantity": "95",
+      "unit": "g"
+    },
+    {
+      "name": "azúcar",
+      "quantity": "17.5",
+      "unit": "g"
+    },
+    {
+      "name": "sal",
+      "quantity": "1/4",
+      "unit": "cdita"
+    },
+    {
+      "name": "leche",
+      "quantity": "168",
+      "unit": "ml"
+    },
+    {
+      "name": "manteca",
+      "quantity": "20-25",
+      "unit": "g"
+    },
+    {
+      "name": "huevo",
+      "quantity": "1",
+      "unit": "unidad"
+    },
+    {
+      "name": "vainilla",
+      "quantity": "1",
+      "unit": "chorrito"
+    }
+  ],
+  "ingredients_table": {
+    "servings": ["1 waffle", "2 waffles", "4 waffles", "6 waffles", "8 waffles"],
+    "rows": [
+      {
+        "ingredient": "Harina común",
+        "amounts": ["95g", "190", "380", "570", "760"]
+      },
+      {
+        "ingredient": "Azúcar",
+        "amounts": ["17.5", "35", "70", "105", "140"]
+      },
+      {
+        "ingredient": "Sal",
+        "amounts": ["1/4 cdita", "1/2 cdita", "1", "1.5", "2"]
+      },
+      {
+        "ingredient": "Leche",
+        "amounts": ["168", "336", "672", "1008", "1344"]
+      },
+      {
+        "ingredient": "Manteca",
+        "amounts": ["20 a 25", "40 a 50g", "80 a 100", "120 a 150", "160 a 200"]
+      },
+      {
+        "ingredient": "Huevos",
+        "amounts": ["1", "2", "4", "6", "8"]
+      },
+      {
+        "ingredient": "Vainilla",
+        "amounts": ["chorrito", "1 cdita", "2", "3", "4"]
+      }
+    ]
+  },
+  "methodology": [
+    "Preparar la mezcla de waffles integrando los ingredientes.",
+    "Enchufar la wafflera estando en 3 y esperar los primeros pitidos hasta que se ponga en verde.",
+    "Usar guantes de cocina antes de verter la mezcla.",
+    "Verter muy lentamente, porque la masa empieza a crecer y puede desbordar.",
+    "Después de verter, sostener la manija de al lado porque tiende a abrirse sola y puede romper el waffle.",
+    "Cuando la mezcla esté estable y la manija ya no haga fuerza, después de aproximadamente 30 segundos, poner un timer de 6 o 7 minutos.",
+    "Cuando suene el timer, poner la wafflera en 4 y cocinar 1 o 2 minutos extra, hasta completar aproximadamente 8 minutos de cocción."
+  ],
+  "flags": ["requiere wafflera", "usar guantes", "tiempo experimental"],
+  "duration": {
+    "activeMinutes": 10,
+    "totalMinutes": 18
+  },
+  "difficulty": "facil",
+  "source": "receta propia",
+  "notes": [
+    "La técnica de cocción está en prueba.",
+    "Verter lento para evitar overflow."
+  ],
+  "tags": ["waffles", "dulce", "desayuno", "merienda"]
+}

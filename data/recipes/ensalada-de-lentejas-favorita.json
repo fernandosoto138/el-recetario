@@ -1,0 +1,83 @@
+{
+  "id": "ensalada-de-lentejas-favorita",
+  "title": "Ensalada de lentejas favorita",
+  "moments": ["Comidas"],
+  "servings": {
+    "amount": 1,
+    "label": "ensalada"
+  },
+  "ingredients": [
+    {
+      "name": "huevos duros",
+      "quantity": "2",
+      "unit": "unidades"
+    },
+    {
+      "name": "lentejas",
+      "quantity": "1",
+      "unit": "caja"
+    },
+    {
+      "name": "levadura nutricional",
+      "quantity": "1",
+      "unit": "cda"
+    },
+    {
+      "name": "sal",
+      "quantity": "1",
+      "unit": "pizca"
+    },
+    {
+      "name": "baharat",
+      "quantity": "1",
+      "unit": "cdita"
+    },
+    {
+      "name": "paprika",
+      "quantity": "1",
+      "unit": "cdita"
+    },
+    {
+      "name": "bayas de goji",
+      "quantity": "a gusto"
+    },
+    {
+      "name": "nueces",
+      "quantity": "a gusto"
+    },
+    {
+      "name": "aceite de chía",
+      "quantity": "a gusto"
+    },
+    {
+      "name": "aceite de oliva",
+      "quantity": "a gusto"
+    },
+    {
+      "name": "roquefort",
+      "quantity": "a gusto"
+    },
+    {
+      "name": "linaza",
+      "quantity": "a gusto"
+    },
+    {
+      "name": "semillas de amapola",
+      "quantity": "a gusto"
+    }
+  ],
+  "methodology": [
+    "Cortar los huevos duros.",
+    "Mezclar las lentejas con levadura nutricional, sal, baharat y paprika.",
+    "Agregar bayas de goji, nueces, roquefort, linaza y semillas de amapola.",
+    "Condimentar con aceite de chía y aceite de oliva.",
+    "Mezclar y servir."
+  ],
+  "flags": ["sin cocción si los huevos ya están listos", "rápido"],
+  "difficulty": "facil",
+  "source": "receta propia",
+  "notes": [
+    "Las cantidades de toppings son a gusto."
+  ],
+  "tags": ["ensalada", "lentejas", "huevo", "rápido"]
+}

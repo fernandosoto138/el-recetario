@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>El recetario</title>
+    <meta
+      name="description"
+      content="Recetas simples para decidir qué comer sin pensarlo de más."
+    >
+    <link rel="stylesheet" href="styles.css">
+    <script src="src/app.js" defer></script>
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="app-header__inner">
+        <p class="eyebrow">El recetario</p>
+        <h1>¿Qué puedo comer?</h1>
+      </div>
+    </header>
+
+    <main class="app-shell">
+      <nav class="moment-tabs" aria-label="Momentos">
+        <button class="moment-tab" type="button" data-moment="Desayunos">
+          Desayunos
+        </button>
+        <button class="moment-tab" type="button" data-moment="Meriendas">
+          Meriendas
+        </button>
+        <button class="moment-tab" type="button" data-moment="Comidas">
+          Comidas
+        </button>
+        <button class="moment-tab" type="button" data-moment="Any">
+          Any
+        </button>
+      </nav>
+
+      <section class="recipe-section" aria-live="polite">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow" id="recipe-count">Cargando recetas</p>
+            <h2 id="moment-title">Recetas</h2>
+          </div>
+        </div>
+
+        <div id="status-message" class="status-message" role="status"></div>
+        <div id="recipe-list" class="recipe-list"></div>
+      </section>
+    </main>
+
+    <template id="recipe-card-template">
+      <article class="recipe-card">
+        <button class="recipe-summary" type="button" aria-expanded="false">
+          <span>
+            <span class="recipe-title"></span>
+            <span class="recipe-meta"></span>
+            <span class="recipe-summary-tags"></span>
+          </span>
+          <span class="summary-icon" aria-hidden="true">+</span>
+        </button>
+
+        <div class="recipe-detail" hidden>
+          <div class="recipe-chip-list"></div>
+
+          <section class="recipe-block ingredients-block">
+            <h3>Ingredientes</h3>
+            <p class="servings"></p>
+            <ul class="ingredients"></ul>
+          </section>
+
+          <section class="recipe-block ingredients-table-block" hidden>
+            <h3>Ingredientes escalados</h3>
+            <div class="table-scroll">
+              <table class="ingredients-table">
+                <thead></thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="recipe-block">
+            <h3>Preparación</h3>
+            <ol class="methodology"></ol>
+          </section>
+
+          <section class="recipe-block notes-block" hidden>
+            <h3>Notas</h3>
+            <ul class="notes"></ul>
+          </section>
+
+          <p class="recipe-source" hidden></p>
+        </div>
+      </article>
+    </template>
+  </body>
+</html>

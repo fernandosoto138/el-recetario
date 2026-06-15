@@ -1,0 +1,67 @@
+{
+  "id": "tarta-estilo-kimchi",
+  "title": "Tarta estilo kimchi",
+  "moments": ["Comidas"],
+  "servings": {
+    "amount": 1,
+    "label": "tarta"
+  },
+  "ingredients": [
+    {
+      "name": "repollo colorado",
+      "quantity": "1",
+      "unit": "unidad"
+    },
+    {
+      "name": "concentrado de tomate",
+      "quantity": "1/2",
+      "unit": "lata"
+    },
+    {
+      "name": "paprika",
+      "quantity": "a gusto"
+    },
+    {
+      "name": "curry picante",
+      "quantity": "a gusto"
+    },
+    {
+      "name": "cayena",
+      "quantity": "a gusto"
+    },
+    {
+      "name": "canela",
+      "quantity": "a gusto"
+    },
+    {
+      "name": "pimentón dulce",
+      "quantity": "a gusto"
+    },
+    {
+      "name": "ajo",
+      "quantity": "a gusto"
+    },
+    {
+      "name": "jengibre",
+      "quantity": "a gusto"
+    },
+    {
+      "name": "pollo hervido o atún",
+      "quantity": "cantidad necesaria"
+    }
+  ],
+  "methodology": [
+    "Cocinar el repollo colorado en sartén.",
+    "Armar el condimento mezclando concentrado de tomate, paprika, curry picante, cayena, canela, pimentón dulce, ajo y jengibre.",
+    "Agregar el condimento al repollo y cocinar un poco.",
+    "Agregar pollo hervido o atún.",
+    "Usar como relleno de tarta."
+  ],
+  "flags": ["relleno", "sartén"],
+  "difficulty": "facil",
+  "source": "receta propia",
+  "notes": [
+    "La receta original no especifica la masa ni el armado final de la tarta."
+  ],
+  "tags": ["tarta", "repollo", "picante", "pollo", "atún"]
+}

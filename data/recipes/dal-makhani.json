@@ -1,0 +1,139 @@
+{
+  "id": "dal-makhani",
+  "title": "Dal Makhani",
+  "moments": ["Comidas"],
+  "servings": {
+    "amount": 3,
+    "label": "porciones"
+  },
+  "ingredients": [
+    {
+      "name": "lentejas",
+      "quantity": "300",
+      "unit": "g",
+      "notes": "soja negra entera urad whole, lentejas beluga o pardinas"
+    },
+    {
+      "name": "jengibre",
+      "quantity": "15",
+      "unit": "g"
+    },
+    {
+      "name": "ajo",
+      "quantity": "4 dientes o 15",
+      "unit": "g"
+    },
+    {
+      "name": "concentrado de tomate",
+      "quantity": "75",
+      "unit": "g"
+    },
+    {
+      "name": "sal",
+      "quantity": "10",
+      "unit": "g"
+    },
+    {
+      "name": "pimentón dulce",
+      "quantity": "1",
+      "unit": "cucharada"
+    },
+    {
+      "name": "cayena",
+      "quantity": "0.5",
+      "unit": "cucharada"
+    },
+    {
+      "name": "garam masala",
+      "quantity": "6",
+      "unit": "g"
+    },
+    {
+      "name": "manteca",
+      "quantity": "90",
+      "unit": "g"
+    },
+    {
+      "name": "nata para montar",
+      "quantity": "90",
+      "unit": "ml"
+    }
+  ],
+  "ingredients_table": {
+    "servings": ["3 porciones", "6 porciones", "9 porciones", "12 porciones"],
+    "rows": [
+      {
+        "ingredient": "Lentejas",
+        "amounts": ["300", "600", "900", "1200"]
+      },
+      {
+        "ingredient": "Pasta Aromática",
+        "amounts": ["-", "-", "-", "-"]
+      },
+      {
+        "ingredient": "Jengibre",
+        "amounts": ["15 gramos", "30", "45", "60"]
+      },
+      {
+        "ingredient": "Ajo",
+        "amounts": ["4 o 15 gramos", "8 o 30", "9 o 45", "60"]
+      },
+      {
+        "ingredient": "Tomate Conc.",
+        "amounts": ["75 gramos", "1 lata", "1.5 latas", "2 latas 4 es mejor"]
+      },
+      {
+        "ingredient": "Sal",
+        "amounts": ["10", "20", "30", "40"]
+      },
+      {
+        "ingredient": "Pimentón dulce",
+        "amounts": ["1 cucharada", "2", "3", "4"]
+      },
+      {
+        "ingredient": "Cayena",
+        "amounts": ["0.5", "1", "1.5", "2 cucharada"]
+      },
+      {
+        "ingredient": "Garam Masala",
+        "amounts": ["6 gramos", "12", "18", "24"]
+      },
+      {
+        "ingredient": "Manteca",
+        "amounts": ["90", "180", "270", "360"]
+      },
+      {
+        "ingredient": "Nata",
+        "amounts": ["90", "180", "270", "360"]
+      }
+    ]
+  },
+  "methodology": [
+    "Limpiar bien las lentejas y dejarlas remojar en agua salada desde el día anterior.",
+    "Cubrir las lentejas con 4 litros de agua.",
+    "Cocinar y retirar la espuma a medida que aparezca.",
+    "Cuando hierva, bajar a fuego medio y cocinar entre 30 y 45 minutos, o hasta que las lentejas queden cremosas por dentro.",
+    "Cambiar de olla y dejar líquido hasta un dedo por encima de la superficie.",
+    "Preparar la pasta aromática con jengibre, ajo, sal, chile en polvo o pimentón con cayena, garam masala y manteca.",
+    "Agregar la pasta aromática a la cacerola y calentar.",
+    "Cuando hierva, dejar medio tapado.",
+    "Cada 5 o 10 minutos, batir un poco para romper parte de las lentejas y volver la preparación más cremosa.",
+    "Agregar la nata para montar y cocinar 15 minutos más."
+  ],
+  "flags": ["requiere remojo", "se puede recalentar"],
+  "duration": {
+    "activeMinutes": 35,
+    "totalMinutes": 90
+  },
+  "difficulty": "media",
+  "source": "Diegodoal",
+  "notes": [
+    "Dal puede referirse a legumbres en general.",
+    "La receta original menciona soja negra entera urad whole de Ap / Alimentos del Mundo, lentejas beluga o pardinas.",
+    "Para reemplazar la pasta de jengibre y ajo, rallar 4 dientes de ajo y 15 g de jengibre fresco.",
+    "Producto mencionado para pasta aromática: TRS Minced Ginger and Garlic Paste.",
+    "Producto mencionado para tomate: Aicha doble concentrado de tomate 28/30%.",
+    "Producto mencionado para chile: chile Kashmiri. Se puede sustituir por pimentón dulce y cayena."
+  ],
+  "tags": ["dal", "lentejas", "india", "legumbres"]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "avena-con-banana",
+  "title": "Avena con banana",
+  "moments": ["Desayunos", "Meriendas"],
+  "servings": {
+    "amount": 1,
+    "label": "persona"
+  },
+  "ingredients": [
+    {
+      "name": "avena",
+      "quantity": "1/2",
+      "unit": "taza"
+    },
+    {
+      "name": "leche o agua",
+      "quantity": "1",
+      "unit": "taza"
+    },
+    {
+      "name": "banana",
+      "quantity": "1",
+      "unit": "unidad"
+    },
+    {
+      "name": "canela",
+      "quantity": "a gusto"
+    }
+  ],
+  "methodology": [
+    "Calentar la avena con leche o agua hasta que espese.",
+    "Pisar media banana y mezclarla con la avena.",
+    "Servir con el resto de la banana en rodajas y canela."
+  ],
+  "flags": ["rapido", "saciante"],
+  "duration": {
+    "activeMinutes": 8,
+    "totalMinutes": 8
+  },
+  "difficulty": "facil",
+  "source": "receta propia",
+  "notes": ["Si queda muy espesa, agregar un poco más de líquido."],
+  "tags": ["dulce"]
+}

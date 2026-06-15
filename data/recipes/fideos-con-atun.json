@@ -1,0 +1,62 @@
+{
+  "id": "fideos-con-atun",
+  "title": "Fideos con atún",
+  "moments": ["Comidas"],
+  "servings": {
+    "amount": 2,
+    "label": "porciones"
+  },
+  "ingredients": [
+    {
+      "name": "fideos",
+      "quantity": "cantidad necesaria"
+    },
+    {
+      "name": "cúrcuma",
+      "quantity": "a gusto"
+    },
+    {
+      "name": "ajo en escamas",
+      "quantity": "a gusto"
+    },
+    {
+      "name": "pimentón",
+      "quantity": "a gusto"
+    },
+    {
+      "name": "locoto",
+      "quantity": "a gusto"
+    },
+    {
+      "name": "crema",
+      "quantity": "cantidad necesaria"
+    },
+    {
+      "name": "atún",
+      "quantity": "1 lata grande o 2 chicas"
+    },
+    {
+      "name": "ras el hanout",
+      "quantity": "1",
+      "unit": "cdita"
+    },
+    {
+      "name": "avena instantánea",
+      "quantity": "cantidad necesaria",
+      "notes": "para espesar"
+    }
+  ],
+  "methodology": [
+    "Hervir los fideos en agua con cúrcuma, ajo en escamas, pimentón y locoto.",
+    "Hacer una salsa con crema, atún, ras el hanout y más locoto.",
+    "Agregar los fideos directo desde el agua de cocción para que la salsa quede más liviana.",
+    "Agregar avena instantánea de a poco para que absorba líquido y la salsa quede espesa."
+  ],
+  "flags": ["rápido", "se puede ajustar con agua de cocción"],
+  "difficulty": "facil",
+  "source": "receta propia",
+  "notes": [
+    "La avena instantánea funciona como espesante. Agregar de a poco para no pasarse."
+  ],
+  "tags": ["fideos", "atún", "crema", "rápido"]
+}

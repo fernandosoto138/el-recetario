@@ -1,0 +1,63 @@
+{
+  "id": "mbeju",
+  "title": "Mbeju",
+  "moments": ["Meriendas"],
+  "servings": {
+    "amount": 1,
+    "label": "mbeju"
+  },
+  "ingredients": [
+    {
+      "name": "mandioca",
+      "quantity": "125",
+      "unit": "g"
+    },
+    {
+      "name": "queso",
+      "quantity": "50",
+      "unit": "g",
+      "notes": "mínimo"
+    },
+    {
+      "name": "leche",
+      "quantity": "a gusto"
+    },
+    {
+      "name": "sal",
+      "quantity": "0.25",
+      "unit": "cdita"
+    }
+  ],
+  "ingredients_table": {
+    "servings": ["1", "2", "3", "4", "5"],
+    "rows": [
+      {
+        "ingredient": "Mandioca",
+        "amounts": ["125", "250", "375", "500", "625"]
+      },
+      {
+        "ingredient": "Queso",
+        "amounts": ["50", "100", "150", "200", "250"]
+      },
+      {
+        "ingredient": "Leche",
+        "amounts": ["a gusto", "a gusto", "a gusto", "a gusto", "a gusto"]
+      },
+      {
+        "ingredient": "Sal",
+        "amounts": ["0.25", "0.5", "0.75", "1", "1.25"]
+      }
+    ]
+  },
+  "methodology": [
+    "Mezclar la mandioca con sal.",
+    "Agregar el queso.",
+    "Sumar leche de a poco hasta lograr una mezcla apenas hidratada.",
+    "Cocinar en sartén caliente hasta que se una y dore de ambos lados."
+  ],
+  "flags": ["rápido", "sartén"],
+  "difficulty": "facil",
+  "source": "receta propia",
+  "notes": ["Cuidado que el queso es el mínimo."],
+  "tags": ["mbeju", "mandioca", "queso"]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "budin-de-banana",
+  "title": "Budín de banana",
+  "moments": ["Meriendas"],
+  "servings": {
+    "amount": 1,
+    "label": "budín"
+  },
+  "ingredients": [
+    {
+      "name": "bananas",
+      "quantity": "3",
+      "unit": "unidades"
+    },
+    {
+      "name": "huevos",
+      "quantity": "2",
+      "unit": "unidades"
+    },
+    {
+      "name": "azúcar",
+      "quantity": "100",
+      "unit": "g"
+    },
+    {
+      "name": "manteca",
+      "quantity": "100",
+      "unit": "g"
+    },
+    {
+      "name": "extracto de vainilla",
+      "quantity": "1",
+      "unit": "cda"
+    },
+    {
+      "name": "harina 0000",
+      "quantity": "150",
+      "unit": "g"
+    },
+    {
+      "name": "soja texturizada",
+      "quantity": "100",
+      "unit": "g"
+    },
+    {
+      "name": "polvo para hornear",
+      "quantity": "1",
+      "unit": "cdita"
+    },
+    {
+      "name": "bicarbonato de sodio",
+      "quantity": "1",
+      "unit": "cdita"
+    },
+    {
+      "name": "canela o baharat",
+      "quantity": "1 cdita de canela o 2 cditas de baharat"
+    }
+  ],
+  "methodology": [
+    "Pisar las bananas.",
+    "Mezclar con huevos, azúcar, manteca y extracto de vainilla.",
+    "Agregar harina, soja texturizada, polvo para hornear, bicarbonato y canela o baharat.",
+    "Mezclar hasta integrar.",
+    "Hornear hasta que el budín esté cocido."
+  ],
+  "flags": ["requiere horno", "metodología pendiente de ajustar"],
+  "difficulty": "facil",
+  "source": "receta propia",
+  "notes": [
+    "La receta original solo tenía ingredientes. Ajustar temperatura, tiempo de horno y procedimiento exacto cuando los tengas."
+  ],
+  "tags": ["budín", "banana", "dulce", "soja"]
+}

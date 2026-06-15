@@ -1,0 +1,39 @@
+{
+  "id": "tostadas-con-huevo",
+  "title": "Tostadas con huevo",
+  "moments": ["Desayunos", "Meriendas"],
+  "servings": {
+    "amount": 1,
+    "label": "persona"
+  },
+  "ingredients": [
+    {
+      "name": "pan",
+      "quantity": "2",
+      "unit": "rebanadas"
+    },
+    {
+      "name": "huevo",
+      "quantity": "1",
+      "unit": "unidad"
+    },
+    {
+      "name": "sal",
+      "quantity": "a gusto"
+    }
+  ],
+  "methodology": [
+    "Tostar el pan.",
+    "Cocinar el huevo como prefieras.",
+    "Servir el huevo sobre las tostadas."
+  ],
+  "flags": ["rapido", "pocos ingredientes"],
+  "duration": {
+    "activeMinutes": 10,
+    "totalMinutes": 10
+  },
+  "difficulty": "facil",
+  "source": "receta propia",
+  "notes": ["Puede hacerse con pan viejo si se tuesta bien."],
+  "tags": ["salado"]
+}

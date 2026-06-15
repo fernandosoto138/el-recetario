@@ -1,0 +1,41 @@
+{
+  "id": "yogur-con-fruta",
+  "title": "Yogur con fruta",
+  "moments": ["Desayunos", "Meriendas"],
+  "servings": {
+    "amount": 1,
+    "label": "persona"
+  },
+  "ingredients": [
+    {
+      "name": "yogur",
+      "quantity": "1",
+      "unit": "pote"
+    },
+    {
+      "name": "fruta",
+      "quantity": "1",
+      "unit": "unidad",
+      "notes": "banana, manzana, pera o la que haya"
+    },
+    {
+      "name": "granola o avena",
+      "quantity": "un puñado",
+      "notes": "opcional"
+    }
+  ],
+  "methodology": [
+    "Cortar la fruta.",
+    "Servir el yogur en un bowl.",
+    "Agregar la fruta y la granola o avena si querés."
+  ],
+  "flags": ["sin cocinar", "rapido"],
+  "duration": {
+    "activeMinutes": 5,
+    "totalMinutes": 5
+  },
+  "difficulty": "facil",
+  "source": "receta propia",
+  "notes": ["Buena opción cuando no hay ganas de cocinar."],
+  "tags": ["dulce", "frío"]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "masa-de-wraps-con-soja",
+  "title": "Masa de wraps con soja",
+  "moments": ["Comidas"],
+  "servings": {
+    "amount": "6-8",
+    "label": "wraps"
+  },
+  "ingredients": [
+    {
+      "name": "harina 000/0000",
+      "quantity": "240",
+      "unit": "g"
+    },
+    {
+      "name": "soja texturizada molida",
+      "quantity": "60",
+      "unit": "g",
+      "notes": "20%"
+    },
+    {
+      "name": "sal",
+      "quantity": "1",
+      "unit": "cdita"
+    },
+    {
+      "name": "aceite",
+      "quantity": "2",
+      "unit": "cdas"
+    },
+    {
+      "name": "agua caliente",
+      "quantity": "220-250",
+      "unit": "ml",
+      "notes": "no hirviendo"
+    }
+  ],
+  "methodology": [
+    "Procesar la soja texturizada si no está en polvo, hasta que quede finita.",
+    "En el bowl de la KitchenAid, mezclar harina, soja molida y sal.",
+    "Colocar el gancho amasador y agregar el aceite.",
+    "Incorporar el agua caliente en forma de hilo.",
+    "Dejar que la masa tome forma; debe quedar suave, hidratada y un poquito pegajosa.",
+    "Amasar a velocidad 1-2 durante 7 minutos.",
+    "Reposar 30 minutos para que la soja se hidrate y la masa no se quiebre.",
+    "Dividir en 6-8 bollitos y estirar bien fino.",
+    "Cocinar en sartén caliente durante 20-30 segundos por lado.",
+    "No sobrecocinar para que los wraps no se endurezcan."
+  ],
+  "flags": ["requiere amasado", "se puede rellenar"],
+  "duration": {
+    "activeMinutes": 25,
+    "totalMinutes": 55
+  },
+  "difficulty": "media",
+  "source": "receta propia",
+  "notes": [
+    "Versión optimizada para wraps flexibles.",
+    "La soja absorbe más agua que la harina, por eso la masa necesita quedar bien hidratada."
+  ],
+  "tags": ["wraps", "masa", "soja"]
+}

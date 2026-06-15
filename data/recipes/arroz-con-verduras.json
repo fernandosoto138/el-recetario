@@ -1,0 +1,46 @@
+{
+  "id": "arroz-con-verduras",
+  "title": "Arroz con verduras",
+  "moments": ["Comidas"],
+  "servings": {
+    "amount": 2,
+    "label": "porciones"
+  },
+  "ingredients": [
+    {
+      "name": "arroz",
+      "quantity": "1",
+      "unit": "taza"
+    },
+    {
+      "name": "verduras salteables",
+      "quantity": "2",
+      "unit": "tazas",
+      "notes": "zanahoria, morrón, cebolla o lo que haya"
+    },
+    {
+      "name": "aceite",
+      "quantity": "1",
+      "unit": "cucharada"
+    },
+    {
+      "name": "sal",
+      "quantity": "a gusto"
+    }
+  ],
+  "methodology": [
+    "Lavar el arroz.",
+    "Cocinar el arroz como de costumbre.",
+    "Saltear las verduras con aceite y sal.",
+    "Mezclar el arroz con las verduras y ajustar condimentos."
+  ],
+  "flags": ["se puede recalentar", "barato"],
+  "duration": {
+    "activeMinutes": 15,
+    "totalMinutes": 30
+  },
+  "difficulty": "facil",
+  "source": "receta propia",
+  "notes": ["Sirve para usar verduras que quedaron sueltas."],
+  "tags": ["simple", "sin horno"]
+}

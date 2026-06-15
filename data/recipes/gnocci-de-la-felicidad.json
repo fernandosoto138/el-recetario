@@ -1,0 +1,80 @@
+{
+  "id": "gnocci-de-la-felicidad",
+  "title": "Gnocci de la felicidad",
+  "moments": ["Comidas"],
+  "servings": {
+    "amount": "4-5",
+    "label": "platos"
+  },
+  "ingredients": [
+    {
+      "name": "calabaza",
+      "quantity": "1",
+      "unit": "unidad"
+    },
+    {
+      "name": "ajo",
+      "quantity": "1/2",
+      "unit": "cabeza"
+    },
+    {
+      "name": "manteca",
+      "quantity": "cantidad necesaria"
+    },
+    {
+      "name": "harina",
+      "quantity": "200-300",
+      "unit": "g"
+    },
+    {
+      "name": "polvo de hornear",
+      "quantity": "1",
+      "unit": "cda"
+    },
+    {
+      "name": "sal",
+      "quantity": "a gusto"
+    },
+    {
+      "name": "pimienta",
+      "quantity": "a gusto"
+    },
+    {
+      "name": "nuez moscada",
+      "quantity": "a gusto"
+    },
+    {
+      "name": "yema",
+      "quantity": "1",
+      "unit": "unidad"
+    },
+    {
+      "name": "curry",
+      "quantity": "a gusto"
+    },
+    {
+      "name": "queso cremon",
+      "quantity": "cantidad necesaria",
+      "notes": "en cubitos para rellenar"
+    }
+  ],
+  "methodology": [
+    "Cocinar la calabaza al horno con el ajo y la manteca.",
+    "Condimentar con sal, pimienta y curry.",
+    "Hacer un puré con la calabaza y el ajo.",
+    "Añadir nuez moscada y más especias si hace falta.",
+    "Agregar la yema, la harina y el polvo de hornear.",
+    "Armar una masa. Va a quedar muy húmeda.",
+    "Si está imposible armar los ñoquis, llevar la masa al freezer.",
+    "Con la masa congelada, armar bolitas y rellenarlas con un cubito de queso cremon.",
+    "Volver a freezar."
+  ],
+  "flags": ["requiere horno", "requiere freezer", "se puede freezar"],
+  "difficulty": "media",
+  "source": "receta propia",
+  "notes": [
+    "Rinde aproximadamente 4 o 5 platos.",
+    "La masa queda muy húmeda; el freezer ayuda a poder formar los ñoquis."
+  ],
+  "tags": ["ñoquis", "calabaza", "queso", "freezer"]
+}

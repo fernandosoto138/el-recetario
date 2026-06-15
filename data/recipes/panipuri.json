@@ -1,0 +1,57 @@
+{
+  "id": "panipuri",
+  "title": "Panipuri",
+  "moments": ["Any"],
+  "servings": {
+    "amount": 6,
+    "label": "trozos"
+  },
+  "ingredients": [
+    {
+      "name": "harina de trigo normal",
+      "quantity": "130",
+      "unit": "g"
+    },
+    {
+      "name": "semolina",
+      "quantity": "110",
+      "unit": "g"
+    },
+    {
+      "name": "aceite de girasol",
+      "quantity": "40",
+      "unit": "ml"
+    },
+    {
+      "name": "agua",
+      "quantity": "80",
+      "unit": "ml"
+    },
+    {
+      "name": "aceite para freír",
+      "quantity": "cantidad necesaria",
+      "notes": "calentar a 180 °C"
+    }
+  ],
+  "methodology": [
+    "Mezclar la harina de trigo normal con la semolina.",
+    "Añadir 40 ml de aceite de girasol y mezclar.",
+    "Agregar 80 ml de agua y mezclar hasta formar una masa.",
+    "Amasar durante 5 minutos, hasta que la masa quede elástica y retome forma.",
+    "Dejar reposar 30 minutos a temperatura ambiente.",
+    "Dividir en 6 trozos y dejarlos reposar con las manos aceitadas.",
+    "Calentar aceite a 180 °C.",
+    "Freír hasta que inflen y queden cocidos."
+  ],
+  "flags": ["requiere fritura", "requiere reposo"],
+  "duration": {
+    "activeMinutes": 20,
+    "totalMinutes": 50
+  },
+  "difficulty": "media",
+  "source": "Diegodoal - https://www.youtube.com/watch?v=e6GTkptEiSY",
+  "notes": [
+    "Receta base de masa frita. Va en Any porque puede acompañar distintas comidas."
+  ],
+  "tags": ["pan", "masa", "fritura"]
+}
